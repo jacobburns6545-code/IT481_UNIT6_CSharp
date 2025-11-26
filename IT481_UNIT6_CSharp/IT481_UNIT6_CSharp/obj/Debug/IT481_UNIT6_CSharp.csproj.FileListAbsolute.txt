@@ -1,0 +1,7 @@
+C:\Users\mutis\source\repos\IT481_UNIT6_CSharp\IT481_UNIT6_CSharp\bin\Debug\IT481_UNIT6_CSharp.exe.config
+C:\Users\mutis\source\repos\IT481_UNIT6_CSharp\IT481_UNIT6_CSharp\bin\Debug\IT481_UNIT6_CSharp.exe
+C:\Users\mutis\source\repos\IT481_UNIT6_CSharp\IT481_UNIT6_CSharp\bin\Debug\IT481_UNIT6_CSharp.pdb
+C:\Users\mutis\source\repos\IT481_UNIT6_CSharp\IT481_UNIT6_CSharp\obj\Debug\IT481_UNIT6_CSharp.csproj.AssemblyReference.cache
+C:\Users\mutis\source\repos\IT481_UNIT6_CSharp\IT481_UNIT6_CSharp\obj\Debug\IT481_UNIT6_CSharp.csproj.CoreCompileInputs.cache
+C:\Users\mutis\source\repos\IT481_UNIT6_CSharp\IT481_UNIT6_CSharp\obj\Debug\IT481_UNIT6_CSharp.exe
+C:\Users\mutis\source\repos\IT481_UNIT6_CSharp\IT481_UNIT6_CSharp\obj\Debug\IT481_UNIT6_CSharp.pdb
